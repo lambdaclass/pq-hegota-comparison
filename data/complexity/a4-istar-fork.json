@@ -1,0 +1,108 @@
+{
+ "label": "IStar fork (A4)",
+ "repo": "<checkouts>/ethrex-wt/eip-8504-proof-frames",
+ "base": "6d64d05e841b9fe0771586851bd1747064844318",
+ "head": "0de02f663803cd4b9e318841c8a3a35cac3cc8dc",
+ "excluded": [
+  "test/tests/pqx"
+ ],
+ "rows": [
+  {
+   "category": "generated or lock",
+   "component": "-",
+   "added": 1,
+   "deleted": 0,
+   "changed": 1
+  },
+  {
+   "category": "production",
+   "component": "Block format and commitments",
+   "added": 22,
+   "deleted": 3,
+   "changed": 25
+  },
+  {
+   "category": "production",
+   "component": "Other",
+   "added": 2,
+   "deleted": 1,
+   "changed": 3
+  },
+  {
+   "category": "tests",
+   "component": "Block format and commitments",
+   "added": 196,
+   "deleted": 0,
+   "changed": 196
+  },
+  {
+   "category": "tests",
+   "component": "Other",
+   "added": 1,
+   "deleted": 0,
+   "changed": 1
+  },
+  {
+   "category": "tests",
+   "component": "RPC (submission and queries)",
+   "added": 1,
+   "deleted": 0,
+   "changed": 1
+  },
+  {
+   "category": "tooling",
+   "component": "-",
+   "added": 1,
+   "deleted": 0,
+   "changed": 1
+  }
+ ],
+ "totals": {
+  "generated or lock": {
+   "added": 1,
+   "deleted": 0,
+   "changed": 1
+  },
+  "production": {
+   "added": 24,
+   "deleted": 4,
+   "changed": 28
+  },
+  "tests": {
+   "added": 198,
+   "deleted": 0,
+   "changed": 198
+  },
+  "tooling": {
+   "added": 1,
+   "deleted": 0,
+   "changed": 1
+  }
+ },
+ "files": {
+  "crates/common/genesis_utils.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "crates/common/types/block_execution_witness.rs": {
+   "added": 2,
+   "deleted": 1
+  },
+  "crates/common/types/genesis.rs": {
+   "added": 218,
+   "deleted": 3
+  },
+  "crates/networking/rpc/rpc.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "fixtures/genesis/l1_native.json": {
+   "added": 1,
+   "deleted": 0
+  },
+  "tooling/ef_tests/state/runner/revm_runner.rs": {
+   "added": 1,
+   "deleted": 0
+  }
+ }
+}

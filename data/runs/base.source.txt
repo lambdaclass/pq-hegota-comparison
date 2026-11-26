@@ -1,0 +1,9 @@
+label=base
+checkout=<checkouts>/ethrex-wt/pqx-base
+branch=pqx-base
+head=6cf389db73a59770978188ebc9cd37ad31d01953
+head_tree=b587397f57d7964202b3959737338dc5e9f9dbc5
+measured_tree=b587397f57d7964202b3959737338dc5e9f9dbc5
+uncommitted_paths=0
+copied=2026-11-26T12:42:18Z
+host=user@measurement-host

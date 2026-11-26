@@ -1,0 +1,59 @@
+warning: ethrex-l2@29.0.1: could not find repository at '/home/user/pqx-hegota/src/a2-m1/crates/l2'; class=Repository (6); code=NotFound (-3)
+warning: ethrex-l2@29.0.1: VERGEN_GIT_SHA set to default
+warning: ethrex@29.0.1: could not find repository at '/home/user/pqx-hegota/src/a2-m1/cmd/ethrex'; class=Repository (6); code=NotFound (-3)
+warning: ethrex@29.0.1: VERGEN_GIT_BRANCH set to default
+warning: ethrex@29.0.1: VERGEN_GIT_SHA set to default
+    Finished `release` profile [optimized] target(s) in 0.32s
+warning: the following packages contain code that will be rejected by a future version of Rust: proc-macro-error2 v2.0.1
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+     Running tests/tests.rs (/home/user/pqx-hegota/target/a2-m1/release/deps/ethrex_tests-1ad0f0567cc1638f)
+
+running 12 tests
+pqx-negative | Alternative 2 | declared and supplied do not match | Pool | claim of another message than the signed one | refused: BadParams("Invalid frame transaction: the claim of a proof frame does not hold")
+pqx-negative | Alternative 2 | declared and supplied do not match | Pool | verifier of another scheme than the proof's | refused: BadParams("Invalid frame transaction: the claim of a proof frame does not hold")
+test pqx::checks::pool_rejects_a_declaration_that_does_not_match_what_is_supplied ... ok
+pqx-negative | Alternative 2 | malformed or truncated signature | Pool | proof one byte short | refused: BadParams("Invalid frame transaction: the claim of a proof frame does not hold")
+pqx-negative | Alternative 2 | invalid signature | Pool | one bit of the proof flipped | refused: BadParams("Invalid frame transaction: the claim of a proof frame does not hold")
+test pqx::checks::pool_rejects_an_invalid_signature ... ok
+pqx-negative | Alternative 2 | malformed or truncated signature | Pool | proof one byte long | refused: BadParams("Invalid frame transaction: the claim of a proof frame does not hold")
+test pqx::checks::pool_rejects_a_malformed_signature ... ok
+pqx-negative | Alternative 2 | invalid signature | Block | one bit of the proof flipped | refused by add_block: InvalidBlock(InvalidTransaction("Invalid frame transaction: the claim of a proof frame does not hold"))
+pqx-negative | Alternative 2 | malformed or truncated signature | Block | proof one byte short | refused by add_block: InvalidBlock(InvalidTransaction("Invalid frame transaction: the claim of a proof frame does not hold"))
+pqx-negative | Alternative 2 | invalid signature | Block | one bit of the proof flipped | refused by add_block_pipeline: InvalidBlock(InvalidTransaction("Invalid frame transaction: the claim of a proof frame does not hold"))
+pqx-negative | Alternative 2 | missing signature | Block | proof frame without a proof | refused by add_block: InvalidBlock(InvalidTransaction("Invalid frame transaction: the claim of a proof frame does not hold"))
+pqx-negative | Alternative 2 | declared and supplied do not match | Block | claim of another message than the signed one | refused by add_block: InvalidBlock(InvalidTransaction("Invalid frame transaction: the claim of a proof frame does not hold"))
+test pqx::checks::import_rejects_a_block_with_an_invalid_signature ... ok
+pqx-negative | Alternative 2 | missing signature | Block | proof frame without a proof | refused by add_block_pipeline: InvalidBlock(InvalidTransaction("Invalid frame transaction: the claim of a proof frame does not hold"))
+pqx-negative | Alternative 2 | malformed or truncated signature | Block | proof one byte short | refused by add_block_pipeline: InvalidBlock(InvalidTransaction("Invalid frame transaction: the claim of a proof frame does not hold"))
+pqx-negative | Alternative 2 | declared and supplied do not match | Block | claim of another message than the signed one | refused by add_block_pipeline: InvalidBlock(InvalidTransaction("Invalid frame transaction: the claim of a proof frame does not hold"))
+pqx-negative | Alternative 2 | missing signature | Block | transaction without a proof frame | refused by add_block: InvalidBlock(InvalidTransaction("Invalid frame transaction: VERIFY frame did not call APPROVE or payer not approved"))
+pqx-negative | Alternative 2 | malformed or truncated signature | Block | proof one byte long | refused by add_block: InvalidBlock(InvalidTransaction("Invalid frame transaction: the claim of a proof frame does not hold"))
+pqx-negative | Alternative 2 | declared and supplied do not match | Block | verifier of another scheme than the proof's | refused by add_block: InvalidBlock(InvalidTransaction("Invalid frame transaction: the claim of a proof frame does not hold"))
+pqx-negative | Alternative 2 | missing signature | Block | transaction without a proof frame | refused by add_block_pipeline: InvalidBlock(InvalidTransaction("Invalid frame transaction: VERIFY frame did not call APPROVE or payer not approved"))
+test pqx::checks::import_rejects_a_block_with_a_missing_signature ... ok
+pqx-negative | Alternative 2 | malformed or truncated signature | Block | proof one byte long | refused by add_block_pipeline: InvalidBlock(InvalidTransaction("Invalid frame transaction: the claim of a proof frame does not hold"))
+pqx-negative | Alternative 2 | declared and supplied do not match | Block | verifier of another scheme than the proof's | refused by add_block_pipeline: InvalidBlock(InvalidTransaction("Invalid frame transaction: the claim of a proof frame does not hold"))
+test pqx::checks::import_rejects_a_block_whose_declarations_do_not_match_what_it_carries ... ok
+test pqx::checks::import_rejects_a_block_with_a_malformed_signature ... ok
+pqx-negative | Alternative 2 | missing signature | Pool | proof frame without a proof | refused: BadParams("Invalid frame transaction: the claim of a proof frame does not hold")
+pqx-negative | Alternative 2 | missing signature | Pool | transaction without a proof frame | refused: BadParams("Frame transaction validation-prefix simulation failed: validation prefix frame reverted")
+test pqx::checks::pool_rejects_a_missing_signature ... ok
+pqx-check | Alternative 2 | transfer | 2 transactions admitted, built and imported on both paths, block gas 1038018
+pqx-migration | Alternative 2 | EIP-7702 delegation to a migrator that stores the key and adopts the validation code with SETCODEFROM | migration gas 133110 | authorized transaction gas 519009 | old key refused with: BadParams("Transaction sender is a contract account (EIP-3607)")
+pqx-check | Alternative 2 | contract_call | 2 transactions admitted, built and imported on both paths, block gas 1026018
+test pqx::checks::externally_owned_account_migrates_and_sends_an_authorized_transaction ... ok
+pqx-negative | Alternative 2 | signature of another key | Block | proof signed with another key | refused by add_block: InvalidBlock(InvalidTransaction("Invalid frame transaction: the claim of a proof frame does not hold"))
+pqx-negative | Alternative 2 | signature of another key | Block | proof signed with another key | refused by add_block_pipeline: InvalidBlock(InvalidTransaction("Invalid frame transaction: the claim of a proof frame does not hold"))
+pqx-negative | Alternative 2 | signature of another key | Block | another key claimed and signing | refused by add_block: InvalidBlock(InvalidTransaction("Invalid frame transaction: VERIFY frame did not call APPROVE or payer not approved"))
+pqx-negative | Alternative 2 | signature of another key | Block | another key claimed and signing | refused by add_block_pipeline: InvalidBlock(InvalidTransaction("Invalid frame transaction: VERIFY frame did not call APPROVE or payer not approved"))
+test pqx::checks::import_rejects_a_block_with_a_signature_of_another_key ... ok
+pqx-negative | Alternative 2 | signature of another key | Pool | proof signed with another key | refused: BadParams("Invalid frame transaction: the claim of a proof frame does not hold")
+pqx-negative | Alternative 2 | signature of another key | Pool | another key claimed and signing | refused: BadParams("Frame transaction validation-prefix simulation failed: validation prefix frame reverted")
+test pqx::checks::pool_rejects_a_signature_of_another_key ... ok
+pqx-check | Alternative 2 | two_claims | 2 transactions admitted, built and imported on both paths, block gas 2037880
+pqx-check | Alternative 2 | eip1559_transfer | 2 transactions admitted, built and imported on both paths, block gas 42000
+pqx-check | Alternative 2 | eip1559_contract_call | 2 transactions admitted, built and imported on both paths, block gas 195840
+test pqx::checks::every_supported_workload_goes_from_submission_to_import ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 1422 filtered out; finished in 0.55s
+

@@ -1,0 +1,10 @@
+a1-m1 build started 2026-11-26T12:18:58Z
+warning: the following packages contain code that will be rejected by a future version of Rust: proc-macro-error2 v2.0.1
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+  Executable tests/tests.rs (/home/user/pqx-hegota/target/release/deps/ethrex_tests-6bcecbbd2e427778)
+a1-m1 build finished 2026-11-26T12:21:51Z
+a1-m1 build started 2026-11-26T12:50:57Z
+warning: the following packages contain code that will be rejected by a future version of Rust: proc-macro-error2 v2.0.1
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+  Executable tests/tests.rs (/home/user/pqx-hegota/target/a1-m1/release/deps/ethrex_tests-6bcecbbd2e427778)
+a1-m1 build finished 2026-11-26T12:53:48Z

@@ -1,0 +1,92 @@
+{
+ "label": "IStar fork (A2)",
+ "repo": "<checkouts>/ethrex-wt/eip-8504-proof-frames",
+ "base": "e1821ec9f3e597b0372728c03485c55e86564ad8",
+ "head": "57c26b17f69d8ea62d0e5d2659f429e1a90cf2bd",
+ "excluded": [
+  "test/tests/pqx"
+ ],
+ "rows": [
+  {
+   "category": "production",
+   "component": "Block format and commitments",
+   "added": 21,
+   "deleted": 3,
+   "changed": 24
+  },
+  {
+   "category": "production",
+   "component": "Other",
+   "added": 2,
+   "deleted": 1,
+   "changed": 3
+  },
+  {
+   "category": "tests",
+   "component": "Block format and commitments",
+   "added": 160,
+   "deleted": 0,
+   "changed": 160
+  },
+  {
+   "category": "tests",
+   "component": "Other",
+   "added": 1,
+   "deleted": 0,
+   "changed": 1
+  },
+  {
+   "category": "tests",
+   "component": "RPC (submission and queries)",
+   "added": 1,
+   "deleted": 0,
+   "changed": 1
+  },
+  {
+   "category": "tooling",
+   "component": "-",
+   "added": 1,
+   "deleted": 0,
+   "changed": 1
+  }
+ ],
+ "totals": {
+  "production": {
+   "added": 23,
+   "deleted": 4,
+   "changed": 27
+  },
+  "tests": {
+   "added": 162,
+   "deleted": 0,
+   "changed": 162
+  },
+  "tooling": {
+   "added": 1,
+   "deleted": 0,
+   "changed": 1
+  }
+ },
+ "files": {
+  "crates/common/genesis_utils.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "crates/common/types/block_execution_witness.rs": {
+   "added": 2,
+   "deleted": 1
+  },
+  "crates/common/types/genesis.rs": {
+   "added": 181,
+   "deleted": 3
+  },
+  "crates/networking/rpc/rpc.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "tooling/ef_tests/state/runner/revm_runner.rs": {
+   "added": 1,
+   "deleted": 0
+  }
+ }
+}

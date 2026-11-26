@@ -1,0 +1,153 @@
+{
+ "label": "A4 M2 without the fork commit",
+ "method": "lines of the milestone-1 head to the branch tip, measurement harness excluded, minus the lines of the commit that adds the IStar fork, per category and component",
+ "base": "cec6323192984e0d2058ca7c54b52433054f6468",
+ "head": "95da93b97c8bf41946aaee11a6bc7ef688490568",
+ "fork_commit": "0de02f663803cd4b9e318841c8a3a35cac3cc8dc",
+ "rows": [
+  {
+   "category": "build configuration",
+   "component": "-",
+   "added": 12,
+   "deleted": 4,
+   "changed": 16
+  },
+  {
+   "category": "documentation",
+   "component": "-",
+   "added": 266,
+   "deleted": 6,
+   "changed": 272
+  },
+  {
+   "category": "generated or lock",
+   "component": "-",
+   "added": 402,
+   "deleted": 0,
+   "changed": 402
+  },
+  {
+   "category": "production",
+   "component": "Block construction",
+   "added": 229,
+   "deleted": 38,
+   "changed": 267
+  },
+  {
+   "category": "production",
+   "component": "Block format and commitments",
+   "added": 80,
+   "deleted": 14,
+   "changed": 94
+  },
+  {
+   "category": "production",
+   "component": "Block validation",
+   "added": 165,
+   "deleted": 22,
+   "changed": 187
+  },
+  {
+   "category": "production",
+   "component": "Cryptographic integration",
+   "added": 150,
+   "deleted": 0,
+   "changed": 150
+  },
+  {
+   "category": "production",
+   "component": "Other (error types)",
+   "added": 4,
+   "deleted": 0,
+   "changed": 4
+  },
+  {
+   "category": "production",
+   "component": "RPC (submission and queries)",
+   "added": 2,
+   "deleted": 1,
+   "changed": 3
+  },
+  {
+   "category": "production",
+   "component": "Transaction types and serialization",
+   "added": 75,
+   "deleted": 5,
+   "changed": 80
+  },
+  {
+   "category": "tests",
+   "component": "Block construction",
+   "added": 119,
+   "deleted": 0,
+   "changed": 119
+  },
+  {
+   "category": "tests",
+   "component": "Block format and commitments",
+   "added": 310,
+   "deleted": 0,
+   "changed": 310
+  },
+  {
+   "category": "tests",
+   "component": "Cryptographic integration",
+   "added": 68,
+   "deleted": 0,
+   "changed": 68
+  },
+  {
+   "category": "tests",
+   "component": "Other",
+   "added": 2541,
+   "deleted": 15,
+   "changed": 2556
+  },
+  {
+   "category": "tests",
+   "component": "Transaction types and serialization",
+   "added": 19,
+   "deleted": 0,
+   "changed": 19
+  },
+  {
+   "category": "tooling",
+   "component": "-",
+   "added": 4,
+   "deleted": 2,
+   "changed": 6
+  }
+ ],
+ "totals": {
+  "build configuration": {
+   "added": 12,
+   "deleted": 4,
+   "changed": 16
+  },
+  "documentation": {
+   "added": 266,
+   "deleted": 6,
+   "changed": 272
+  },
+  "generated or lock": {
+   "added": 402,
+   "deleted": 0,
+   "changed": 402
+  },
+  "production": {
+   "added": 705,
+   "deleted": 80,
+   "changed": 785
+  },
+  "tests": {
+   "added": 3057,
+   "deleted": 15,
+   "changed": 3072
+  },
+  "tooling": {
+   "added": 4,
+   "deleted": 2,
+   "changed": 6
+  }
+ }
+}

@@ -1,0 +1,105 @@
+{
+  "build": {
+    "cargo": "cargo 1.97.1 (c980f4866 2026-06-30)",
+    "cargo_config": "[target.x86_64-unknown-linux-gnu]\nrustflags = [\n    \"-Ctarget-cpu=x86-64-v3\",\n    \"-Ctarget-feature=+avx2,+sse2,+ssse3,+sse4.1,+sse4.2,+bmi1,+lzcnt,+pclmulqdq\",\n]\n",
+    "debug_assertions": false,
+    "encoded_rustflags_at_compile_time": null,
+    "profile": "release",
+    "release_profile_in_manifest": "[profile.release]\nopt-level = 3\nlto = \"thin\"\ncodegen-units = 1",
+    "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)\nbinary: rustc\ncommit-hash: 8bab26f4f68e0e26f0bb7960be334d5b520ea452\ncommit-date: 2026-07-14\nhost: x86_64-unknown-linux-gnu\nrelease: 1.97.1\nLLVM version: 22.1.6",
+    "rustflags_at_compile_time": "-C target-cpu=native",
+    "target_features_compiled_in": [
+      "avx2",
+      "avx512f",
+      "bmi2",
+      "sha",
+      "aes"
+    ]
+  },
+  "identity": {
+    "alternative": "Alternative 4",
+    "alternative_id": "a4",
+    "milestone": 2,
+    "proposal": "EIP-8141 with declarative claims",
+    "signature_scheme": "leanSPHINCS"
+  },
+  "machine": {
+    "arch": "x86_64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "kernel": "Linux 6.12.113+deb13-amd64 x86_64",
+    "logical_cores": 32,
+    "memory_bytes": 64967741440,
+    "os": "linux",
+    "physical_cores": 16
+  },
+  "run_id": "1795702285-1583508",
+  "schema": 1,
+  "settings": {
+    "block_gas_limit": 200000000,
+    "block_sizes": "1,16,64,128,256,max",
+    "call_gas_limit": 50000,
+    "capacity_margin": 8,
+    "fork": "hegota",
+    "genesis": null,
+    "iterations": 30,
+    "iterations_large_blocks": 30,
+    "key_cache": true,
+    "max_fee_per_gas": 10000000000,
+    "max_priority_fee_per_gas": 1000000000,
+    "verify_gas_limit": 50000,
+    "warmup_iterations": 3,
+    "workloads": [
+      "transfer",
+      "contract_call",
+      "two_claims",
+      "eip1559_transfer",
+      "eip1559_contract_call"
+    ]
+  },
+  "source": {
+    "adapter_rs_keccak256_at_compile_time": "0x9634b50d76f5397564a3e079ce379ed294f6f8ba5782bc01bb82111f4850a8f8",
+    "adapter_rs_sha256": "c565026216a2919368c3aa96a10ac1910efc686ed91834a37eece828d311a8ce",
+    "branch": null,
+    "checks_rs_sha256": "48d4e610594f7cbe34a904035a38f0bef6c52811b2a1803fa594372692964d5f",
+    "commit": null,
+    "lifecycle_rs_keccak256_at_compile_time": "0x969dbd9e1f9d4124f61fc69ed1805e453529bc1cb76570caad27597cbbc3a7fe",
+    "lifecycle_rs_sha256": "6c0b7a463ee1220247a30ecb1f1c0e4001cfbf13c560a90327281af528cac025",
+    "uncommitted_changes": 0
+  },
+  "started_unix_seconds": 1795702285,
+  "threads": {
+    "RAYON_NUM_THREADS": null,
+    "add_block_execution_threads": 1,
+    "available_parallelism": 32,
+    "block_pipeline_execution_threads": 32,
+    "block_pipeline_execution_threads_note": "derived: RAYON_NUM_THREADS when positive, else the available parallelism",
+    "payload_builder_execution_threads": 1,
+    "pool_admission_threads": 1,
+    "state_root_pool_threads": 17
+  },
+  "verification": [
+    {
+      "how": "as before IStar: the witness of each claim is verified once, natively, on the calling thread, one after another in the order of the claims, before any state is read and before the validation prefix is simulated; the revalidation after a block does not repeat it",
+      "stage": "pool admission"
+    },
+    {
+      "how": "no signature is verified: the builder proves them. Once no transaction will be added it aggregates the leanSPHINCS witnesses it took from the pool into one proof, inside build_payload, which waits for it. The prover runs one proof at a time in the process and proves the leaves and the nodes of the aggregation tree one after another, each on leanVM's own pool of workers: the physical cores, less one performance core on a machine that also has efficiency cores, or what LEANVM_NUM_THREADS says; RAYON_NUM_THREADS does not size it",
+      "stage": "block construction"
+    },
+    {
+      "how": "no signature is verified: one verification of the block's aggregate proof, against the leanSPHINCS dependencies derived from the block's transactions, on the calling thread, before execution; the proof's verifier is single threaded",
+      "stage": "block import, add_block"
+    },
+    {
+      "how": "the same single verification on the calling thread, before execution starts; only the execution of the transactions uses the thread pool",
+      "stage": "block import, add_block_pipeline"
+    }
+  ],
+  "verifier": [
+    {
+      "name": "lean_sphincs",
+      "source": "git+https://github.com/leanEthereum/leanVM?rev=92a97c919b2f2d6fe09853090b6b23f781ecec07#92a97c919b2f2d6fe09853090b6b23f781ecec07",
+      "version": "0.1.0"
+    }
+  ]
+}

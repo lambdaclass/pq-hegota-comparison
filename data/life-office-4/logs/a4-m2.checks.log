@@ -1,0 +1,77 @@
+warning: ethrex-l2@29.0.1: could not find repository at '/home/user/pqx-hegota/src/a4-m2/crates/l2'; class=Repository (6); code=NotFound (-3)
+warning: ethrex-l2@29.0.1: VERGEN_GIT_SHA set to default
+warning: ethrex@29.0.1: could not find repository at '/home/user/pqx-hegota/src/a4-m2/cmd/ethrex'; class=Repository (6); code=NotFound (-3)
+warning: ethrex@29.0.1: VERGEN_GIT_BRANCH set to default
+warning: ethrex@29.0.1: VERGEN_GIT_SHA set to default
+    Finished `release` profile [optimized] target(s) in 0.29s
+warning: the following packages contain code that will be rejected by a future version of Rust: proc-macro-error2 v2.0.1
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+     Running tests/tests.rs (/home/user/pqx-hegota/target/a4-m2/release/deps/ethrex_tests-7f55fea095ce3129)
+
+running 12 tests
+pqx-negative | Alternative 4 | missing signature | Pool | transaction body submitted without its pooled representation | refused: BadParams("a frame transaction is submitted in its pooled representation, rlp([tx_body, wrapper_version, witnesses, blob_sidecar])")
+pqx-negative | Alternative 4 | invalid signature | Pool | one bit of the witness flipped | refused: BadParams("Witness 0 does not satisfy its claim")
+pqx-negative | Alternative 4 | missing signature | Pool | empty witness list | refused: BadParams("Frame transaction has 1 claims and was submitted with 0 witnesses")
+pqx-negative | Alternative 4 | invalid signature | Pool | one bit of the witness flipped, from a peer | refused: ClaimNotSatisfied(0): Witness 0 does not satisfy its claim
+test pqx::checks::pool_rejects_an_invalid_signature ... ok
+pqx-negative | Alternative 4 | declared and supplied do not match | Pool | two witnesses for one claim | refused: BadParams("witnesses take 15489 bytes, more than the 7746 the claims of the transaction allow")
+pqx-negative | Alternative 4 | malformed or truncated signature | Pool | witness one byte short | refused: BadParams("Witness 0 is 7739 bytes long and its claim requires 7740")
+pqx-negative | Alternative 4 | signature of another key | Pool | witness signed with another key | refused: BadParams("Witness 0 does not satisfy its claim")
+pqx-negative | Alternative 4 | missing signature | Pool | empty witness list, from a peer | refused: ClaimWitnessCountMismatch { expected: 1, found: 0 }: Frame transaction has 1 claims and was submitted with 0 witnesses
+pqx-negative | Alternative 4 | declared and supplied do not match | Pool | witness for a transaction that declares no claim | refused: BadParams("witnesses take 7746 bytes, more than the 1 the claims of the transaction allow")
+pqx-negative | Alternative 4 | signature of another key | Pool | another key claimed and signing | refused: BadParams("Frame transaction validation-prefix simulation failed: validation prefix frame reverted")
+pqx-negative | Alternative 4 | malformed or truncated signature | Pool | witness one byte long | refused: BadParams("witnesses take 7747 bytes, more than the 7746 the claims of the transaction allow")
+test pqx::checks::pool_rejects_a_signature_of_another_key ... ok
+pqx-negative | Alternative 4 | missing signature | Pool | no claim and no witness | refused: BadParams("Frame transaction validation-prefix simulation failed: validation prefix frame reverted")
+pqx-negative | Alternative 4 | malformed or truncated signature | Pool | witness one byte long, from a peer | refused: Custom("witnesses take 7747 bytes, more than the 7746 the claims of the transaction allow")
+pqx-negative | Alternative 4 | declared and supplied do not match | Pool | one witness for two claims | refused: BadParams("Frame transaction has 2 claims and was submitted with 1 witnesses")
+test pqx::checks::pool_rejects_a_missing_signature ... ok
+pqx-negative | Alternative 4 | declared and supplied do not match | Pool | witnesses in another order than their claims | refused: BadParams("Witness 0 does not satisfy its claim")
+pqx-negative | Alternative 4 | malformed or truncated signature | Pool | empty witness | refused: BadParams("Witness 0 is 0 bytes long and its claim requires 7740")
+test pqx::checks::pool_rejects_a_malformed_signature ... ok
+pqx-negative | Alternative 4 | declared and supplied do not match | Pool | witness that signs another message than the claim's | refused: BadParams("Witness 0 does not satisfy its claim")
+test pqx::checks::pool_rejects_a_declaration_that_does_not_match_what_is_supplied ... ok
+pqx-check | Alternative 4 | transfer | 2 transactions admitted, built and imported on both paths, block gas 133756
+pqx-negative | Alternative 4 | invalid signature | Block | one bit in the middle of the proof flipped | refused by add_block: InvalidBlock(InvalidAggregateProof(1))
+pqx-negative | Alternative 4 | invalid signature | Block | one bit in the middle of the proof flipped | refused by add_block_pipeline: InvalidBlock(InvalidAggregateProof(1))
+pqx-negative | Alternative 4 | malformed or truncated signature | Block | proof one byte short | refused by add_block: InvalidBlock(InvalidAggregateProof(1))
+pqx-negative | Alternative 4 | invalid signature | Block | one bit of the proof's last byte flipped | refused by add_block: InvalidBlock(InvalidAggregateProof(1))
+pqx-negative | Alternative 4 | malformed or truncated signature | Block | proof one byte short | refused by add_block_pipeline: InvalidBlock(InvalidAggregateProof(1))
+pqx-negative | Alternative 4 | invalid signature | Block | one bit of the proof's last byte flipped | refused by add_block_pipeline: InvalidBlock(InvalidAggregateProof(1))
+pqx-negative | Alternative 4 | malformed or truncated signature | Block | proof one byte long | refused by add_block: InvalidBlock(InvalidAggregateProof(1))
+pqx-negative | Alternative 4 | missing signature | Block | empty claim witnesses: no proof | refused by add_block: InvalidBlock(InvalidAggregateProof(1))
+test pqx::checks::import_rejects_a_block_with_an_invalid_signature ... ok
+pqx-negative | Alternative 4 | malformed or truncated signature | Block | proof one byte long | refused by add_block_pipeline: InvalidBlock(InvalidAggregateProof(1))
+pqx-negative | Alternative 4 | missing signature | Block | empty claim witnesses: no proof | refused by add_block_pipeline: InvalidBlock(InvalidAggregateProof(1))
+pqx-migration | Alternative 4 | EIP-7702 delegation to a migrator that stores the key and adopts the validation code with SETCODEFROM | migration gas 133110 | authorized transaction gas 68977 | old key refused with: BadParams("Transaction sender is a contract account (EIP-3607)")
+test pqx::checks::externally_owned_account_migrates_and_sends_an_authorized_transaction ... ok
+pqx-negative | Alternative 4 | malformed or truncated signature | Block | the signature itself in place of the proof | refused by add_block: InvalidBlock(InvalidAggregateProof(1))
+pqx-negative | Alternative 4 | missing signature | Block | an empty proof spelled out | refused by add_block: InvalidBlock(InvalidClaimWitnesses("claim witnesses hold no aggregate proof and no witness, which is encoded as the empty byte string"))
+pqx-negative | Alternative 4 | malformed or truncated signature | Block | the signature itself in place of the proof | refused by add_block_pipeline: InvalidBlock(InvalidAggregateProof(1))
+pqx-negative | Alternative 4 | missing signature | Block | an empty proof spelled out | refused by add_block_pipeline: InvalidBlock(InvalidClaimWitnesses("claim witnesses hold no aggregate proof and no witness, which is encoded as the empty byte string"))
+pqx-negative | Alternative 4 | signature of another key | Block | proof made for another key's signature of the same message | refused by add_block: InvalidBlock(InvalidAggregateProof(1))
+test pqx::checks::import_rejects_a_block_with_a_missing_signature ... ok
+pqx-negative | Alternative 4 | malformed or truncated signature | Block | proof padded past its size bound | refused by add_block: InvalidBlock(InvalidClaimWitnesses("the aggregate proof is 1048577 bytes, more than MAX_AGGREGATE_PROOF_BYTES"))
+pqx-negative | Alternative 4 | signature of another key | Block | proof made for another key's signature of the same message | refused by add_block_pipeline: InvalidBlock(InvalidAggregateProof(1))
+test pqx::checks::import_rejects_a_block_with_a_signature_of_another_key ... ok
+pqx-negative | Alternative 4 | malformed or truncated signature | Block | proof padded past its size bound | refused by add_block_pipeline: InvalidBlock(InvalidClaimWitnesses("the aggregate proof is 1048577 bytes, more than MAX_AGGREGATE_PROOF_BYTES"))
+test pqx::checks::import_rejects_a_block_with_a_malformed_signature ... ok
+pqx-check | Alternative 4 | contract_call | 2 transactions admitted, built and imported on both paths, block gas 195840
+pqx-negative | Alternative 4 | declared and supplied do not match | Block | proof of the block's claim and of one more | refused by add_block: InvalidBlock(InvalidAggregateProof(1))
+pqx-negative | Alternative 4 | declared and supplied do not match | Block | proof of the block's claim and of one more | refused by add_block_pipeline: InvalidBlock(InvalidAggregateProof(1))
+pqx-negative | Alternative 4 | declared and supplied do not match | Block | proof of the key's signature of another message | refused by add_block: InvalidBlock(InvalidAggregateProof(1))
+pqx-negative | Alternative 4 | declared and supplied do not match | Block | proof of the key's signature of another message | refused by add_block_pipeline: InvalidBlock(InvalidAggregateProof(1))
+pqx-check | Alternative 4 | two_claims | 2 transactions admitted, built and imported on both paths, block gas 228108
+pqx-negative | Alternative 4 | declared and supplied do not match | Block | the signature as a raw witness beside the proof | refused by add_block: InvalidBlock(ClaimWitnessesCountMismatch { expected: 0, found: 1 })
+pqx-check | Alternative 4 | eip1559_transfer | 2 transactions admitted, built and imported on both paths, block gas 42000
+pqx-check | Alternative 4 | eip1559_contract_call | 2 transactions admitted, built and imported on both paths, block gas 195840
+test pqx::checks::every_supported_workload_goes_from_submission_to_import ... okpqx-negative | Alternative 4 | declared and supplied do not match | Block | the signature as a raw witness beside the proof | refused by add_block_pipeline: InvalidBlock(ClaimWitnessesCountMismatch { expected: 0, found: 1 })
+
+pqx-negative | Alternative 4 | declared and supplied do not match | Block | the signature in the raw form of the fork before | refused by add_block: InvalidBlock(InvalidClaimWitnesses("claim witnesses version 0x00 is not the one the block's fork defines"))
+pqx-negative | Alternative 4 | declared and supplied do not match | Block | the signature in the raw form of the fork before | refused by add_block_pipeline: InvalidBlock(InvalidClaimWitnesses("claim witnesses version 0x00 is not the one the block's fork defines"))
+pqx-negative | Alternative 4 | declared and supplied do not match | Block | header commitment that is not the claim witnesses' | refused by add_block: InvalidBlock(ClaimWitnessesHashMismatch)
+pqx-negative | Alternative 4 | declared and supplied do not match | Block | header commitment that is not the claim witnesses' | refused by add_block_pipeline: InvalidBlock(ClaimWitnessesHashMismatch)
+test pqx::checks::import_rejects_a_block_whose_declarations_do_not_match_what_it_carries ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 1472 filtered out; finished in 1.39s
+

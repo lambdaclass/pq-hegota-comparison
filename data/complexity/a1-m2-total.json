@@ -1,0 +1,476 @@
+{
+ "label": "A1 M2 with the fork",
+ "repo": "<checkouts>/ethrex-wt/eip-8504-proof-frames",
+ "base": "897a4fc9ecd869a8b86e99167fef46404ab1c50b",
+ "head": "4bf8a36b8d0312aefe4771a943c8817a94067f64",
+ "excluded": [
+  "test/tests/pqx"
+ ],
+ "rows": [
+  {
+   "category": "build configuration",
+   "component": "-",
+   "added": 6,
+   "deleted": 1,
+   "changed": 7
+  },
+  {
+   "category": "documentation",
+   "component": "-",
+   "added": 131,
+   "deleted": 9,
+   "changed": 140
+  },
+  {
+   "category": "generated or lock",
+   "component": "-",
+   "added": 403,
+   "deleted": 0,
+   "changed": 403
+  },
+  {
+   "category": "production",
+   "component": "Block construction",
+   "added": 167,
+   "deleted": 21,
+   "changed": 188
+  },
+  {
+   "category": "production",
+   "component": "Block format and commitments",
+   "added": 273,
+   "deleted": 10,
+   "changed": 283
+  },
+  {
+   "category": "production",
+   "component": "Block validation",
+   "added": 156,
+   "deleted": 3,
+   "changed": 159
+  },
+  {
+   "category": "production",
+   "component": "Cryptographic integration",
+   "added": 150,
+   "deleted": 0,
+   "changed": 150
+  },
+  {
+   "category": "production",
+   "component": "EVM, opcodes and precompiles",
+   "added": 61,
+   "deleted": 21,
+   "changed": 82
+  },
+  {
+   "category": "production",
+   "component": "Engine API",
+   "added": 105,
+   "deleted": 16,
+   "changed": 121
+  },
+  {
+   "category": "production",
+   "component": "Mempool",
+   "added": 18,
+   "deleted": 8,
+   "changed": 26
+  },
+  {
+   "category": "production",
+   "component": "Other",
+   "added": 2,
+   "deleted": 1,
+   "changed": 3
+  },
+  {
+   "category": "production",
+   "component": "Other (blockchain.rs)",
+   "added": 1,
+   "deleted": 0,
+   "changed": 1
+  },
+  {
+   "category": "production",
+   "component": "Other (error types)",
+   "added": 10,
+   "deleted": 0,
+   "changed": 10
+  },
+  {
+   "category": "production",
+   "component": "Other (stateless guest)",
+   "added": 1,
+   "deleted": 0,
+   "changed": 1
+  },
+  {
+   "category": "production",
+   "component": "RPC (submission and queries)",
+   "added": 43,
+   "deleted": 5,
+   "changed": 48
+  },
+  {
+   "category": "production",
+   "component": "Transaction types and serialization",
+   "added": 45,
+   "deleted": 4,
+   "changed": 49
+  },
+  {
+   "category": "production",
+   "component": "Transaction validation",
+   "added": 58,
+   "deleted": 12,
+   "changed": 70
+  },
+  {
+   "category": "tests",
+   "component": "Block format and commitments",
+   "added": 514,
+   "deleted": 1,
+   "changed": 515
+  },
+  {
+   "category": "tests",
+   "component": "Block validation",
+   "added": 217,
+   "deleted": 0,
+   "changed": 217
+  },
+  {
+   "category": "tests",
+   "component": "Cryptographic integration",
+   "added": 68,
+   "deleted": 0,
+   "changed": 68
+  },
+  {
+   "category": "tests",
+   "component": "Engine API",
+   "added": 91,
+   "deleted": 0,
+   "changed": 91
+  },
+  {
+   "category": "tests",
+   "component": "Other",
+   "added": 1829,
+   "deleted": 0,
+   "changed": 1829
+  },
+  {
+   "category": "tests",
+   "component": "Other (L2 code touched)",
+   "added": 2,
+   "deleted": 0,
+   "changed": 2
+  },
+  {
+   "category": "tests",
+   "component": "Other (stateless guest)",
+   "added": 1,
+   "deleted": 0,
+   "changed": 1
+  },
+  {
+   "category": "tests",
+   "component": "P2P networking",
+   "added": 1,
+   "deleted": 0,
+   "changed": 1
+  },
+  {
+   "category": "tests",
+   "component": "RPC (submission and queries)",
+   "added": 5,
+   "deleted": 0,
+   "changed": 5
+  },
+  {
+   "category": "tests",
+   "component": "Transaction types and serialization",
+   "added": 2,
+   "deleted": 0,
+   "changed": 2
+  },
+  {
+   "category": "tests",
+   "component": "Transaction validation",
+   "added": 64,
+   "deleted": 0,
+   "changed": 64
+  },
+  {
+   "category": "tooling",
+   "component": "-",
+   "added": 8,
+   "deleted": 0,
+   "changed": 8
+  }
+ ],
+ "totals": {
+  "build configuration": {
+   "added": 6,
+   "deleted": 1,
+   "changed": 7
+  },
+  "documentation": {
+   "added": 131,
+   "deleted": 9,
+   "changed": 140
+  },
+  "generated or lock": {
+   "added": 403,
+   "deleted": 0,
+   "changed": 403
+  },
+  "production": {
+   "added": 1090,
+   "deleted": 101,
+   "changed": 1191
+  },
+  "tests": {
+   "added": 2794,
+   "deleted": 1,
+   "changed": 2795
+  },
+  "tooling": {
+   "added": 8,
+   "deleted": 0,
+   "changed": 8
+  }
+ },
+ "files": {
+  "Cargo.lock": {
+   "added": 201,
+   "deleted": 0
+  },
+  "Cargo.toml": {
+   "added": 1,
+   "deleted": 0
+  },
+  "crates/blockchain/Cargo.toml": {
+   "added": 1,
+   "deleted": 1
+  },
+  "crates/blockchain/blockchain.rs": {
+   "added": 14,
+   "deleted": 4
+  },
+  "crates/blockchain/dependency_proof.rs": {
+   "added": 351,
+   "deleted": 0
+  },
+  "crates/blockchain/dependency_witnesses.rs": {
+   "added": 12,
+   "deleted": 1
+  },
+  "crates/blockchain/mempool.rs": {
+   "added": 11,
+   "deleted": 4
+  },
+  "crates/blockchain/payload.rs": {
+   "added": 167,
+   "deleted": 21
+  },
+  "crates/common/crypto/Cargo.toml": {
+   "added": 4,
+   "deleted": 0
+  },
+  "crates/common/crypto/leansphincs_aggregation.rs": {
+   "added": 216,
+   "deleted": 0
+  },
+  "crates/common/crypto/lib.rs": {
+   "added": 2,
+   "deleted": 0
+  },
+  "crates/common/errors.rs": {
+   "added": 10,
+   "deleted": 0
+  },
+  "crates/common/genesis_utils.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "crates/common/rlp/benches/decode.rs": {
+   "added": 2,
+   "deleted": 0
+  },
+  "crates/common/rlp/benches/encode.rs": {
+   "added": 2,
+   "deleted": 0
+  },
+  "crates/common/serde_utils.rs": {
+   "added": 28,
+   "deleted": 0
+  },
+  "crates/common/types/block.rs": {
+   "added": 432,
+   "deleted": 3
+  },
+  "crates/common/types/block_execution_witness.rs": {
+   "added": 2,
+   "deleted": 1
+  },
+  "crates/common/types/genesis.rs": {
+   "added": 323,
+   "deleted": 8
+  },
+  "crates/common/types/transaction.rs": {
+   "added": 169,
+   "deleted": 16
+  },
+  "crates/common/validation.rs": {
+   "added": 4,
+   "deleted": 2
+  },
+  "crates/guest-program/src/common/execution.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "crates/guest-program/src/l1/program.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "crates/l2/sequencer/native_rollup/l1_advancer.rs": {
+   "added": 2,
+   "deleted": 0
+  },
+  "crates/networking/p2p/sync/backfill.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "crates/networking/rpc/engine/payload.rs": {
+   "added": 45,
+   "deleted": 14
+  },
+  "crates/networking/rpc/eth/block.rs": {
+   "added": 3,
+   "deleted": 1
+  },
+  "crates/networking/rpc/eth/logs.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "crates/networking/rpc/rpc.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "crates/networking/rpc/test_utils.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "crates/networking/rpc/types/block.rs": {
+   "added": 18,
+   "deleted": 2
+  },
+  "crates/networking/rpc/types/payload.rs": {
+   "added": 151,
+   "deleted": 2
+  },
+  "crates/networking/rpc/types/receipt.rs": {
+   "added": 24,
+   "deleted": 2
+  },
+  "crates/storage/store.rs": {
+   "added": 4,
+   "deleted": 0
+  },
+  "crates/vm/backends/levm/mod.rs": {
+   "added": 38,
+   "deleted": 8
+  },
+  "crates/vm/levm/src/vm.rs": {
+   "added": 20,
+   "deleted": 10
+  },
+  "crates/vm/lib.rs": {
+   "added": 3,
+   "deleted": 3
+  },
+  "docs/eip-8504.md": {
+   "added": 131,
+   "deleted": 9
+  },
+  "fixtures/genesis/l1_native.json": {
+   "added": 1,
+   "deleted": 0
+  },
+  "test/tests/blockchain/eip8288_tests.rs": {
+   "added": 1533,
+   "deleted": 0
+  },
+  "test/tests/blockchain/l1_tx_type_tests.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "test/tests/blockchain/logs_bloom_tests.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "test/tests/blockchain/mod.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "test/tests/blockchain/typed_zero_transaction_tests.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "test/tests/blockchain/wrong_chain_id_tests.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "test/tests/common/frame_tx_validation_tests.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "test/tests/l2/ssz_round_trip.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "test/tests/levm/eip8288_tests.rs": {
+   "added": 281,
+   "deleted": 0
+  },
+  "test/tests/levm/mod.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "test/tests/storage/store_tests.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "test/tests/tests.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "tooling/Cargo.lock": {
+   "added": 201,
+   "deleted": 0
+  },
+  "tooling/ef_tests/blockchain/types.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "tooling/ef_tests/state/runner/revm_runner.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "tooling/ef_tests/state_v2/src/modules/block_runner.rs": {
+   "added": 2,
+   "deleted": 0
+  },
+  "tooling/ethrex-evm/src/t8n/mod.rs": {
+   "added": 1,
+   "deleted": 0
+  },
+  "tooling/migrations/src/utils.rs": {
+   "added": 3,
+   "deleted": 0
+  }
+ }
+}

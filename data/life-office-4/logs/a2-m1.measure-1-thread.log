@@ -1,0 +1,36 @@
+warning: ethrex-l2@29.0.1: could not find repository at '/home/user/pqx-hegota/src/a2-m1/crates/l2'; class=Repository (6); code=NotFound (-3)
+warning: ethrex-l2@29.0.1: VERGEN_GIT_SHA set to default
+warning: ethrex@29.0.1: could not find repository at '/home/user/pqx-hegota/src/a2-m1/cmd/ethrex'; class=Repository (6); code=NotFound (-3)
+warning: ethrex@29.0.1: VERGEN_GIT_BRANCH set to default
+warning: ethrex@29.0.1: VERGEN_GIT_SHA set to default
+    Finished `release` profile [optimized] target(s) in 0.29s
+warning: the following packages contain code that will be rejected by a future version of Rust: proc-macro-error2 v2.0.1
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+     Running tests/tests.rs (/home/user/pqx-hegota/target/a2-m1/release/deps/ethrex_tests-1ad0f0567cc1638f)
+
+running 1 test
+test pqx::lifecycle::measure ... pqx: meta written to /home/user/pqx-hegota/data/life/.step.1214911/a2-m1.meta.1795698226-1405483.json
+pqx: Alternative 2 transfer n=256: preparing 256 transactions
+pqx: Alternative 2 transfer n=256: included 256 of 256, block 2035858 bytes, gas 132866304
+pqx: Alternative 2 transfer n=max: preparing 393 transactions
+pqx: Alternative 2 transfer n=max: included 385 of 393, block 3061408 bytes, gas 199818465
+pqx: Alternative 2 contract_call n=256: preparing 256 transactions
+pqx: Alternative 2 contract_call n=256: included 256 of 256, block 2036626 bytes, gas 131330304
+pqx: Alternative 2 contract_call n=max: preparing 397 transactions
+pqx: Alternative 2 contract_call n=max: included 389 of 397, block 3094375 bytes, gas 199560501
+pqx: Alternative 2 two_claims n=256: preparing 256 transactions
+pqx: Alternative 2 two_claims n=256: does not fit, the builder included 196 of 256
+pqx: Alternative 2 two_claims n=max: preparing 204 transactions
+pqx: Alternative 2 two_claims n=max: included 196 of 204, block 3095302 bytes, gas 199712240
+pqx: Alternative 2 eip1559_transfer n=256: preparing 256 transactions
+pqx: Alternative 2 eip1559_transfer n=256: included 256 of 256, block 29320 bytes, gas 5376000
+pqx: Alternative 2 eip1559_transfer n=max: preparing 9531 transactions
+pqx: Alternative 2 eip1559_transfer n=max: included 9521 of 9531, block 1066897 bytes, gas 199941000
+pqx: Alternative 2 eip1559_contract_call n=256: preparing 256 transactions
+pqx: Alternative 2 eip1559_contract_call n=256: included 256 of 256, block 29581 bytes, gas 25067520
+pqx: Alternative 2 eip1559_contract_call n=max: preparing 2050 transactions
+pqx: Alternative 2 eip1559_contract_call n=max: included 2040 of 2050, block 231152 bytes, gas 199756800
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1433 filtered out; finished in 75.01s
+

@@ -1,0 +1,9 @@
+label=a2-m2
+checkout=<checkouts>/ethrex-wt/eip-8141-proof-frames
+branch=eip-8141-proof-frames
+head=a696cc0dca8c5d0378ccb1ef85ff4c62005f7ef5
+head_tree=bba3fd299182e53d9e122e5272f417a301182a64
+measured_tree=bba3fd299182e53d9e122e5272f417a301182a64
+uncommitted_paths=0
+copied=2026-11-26T14:46:03Z
+host=user@measurement-host

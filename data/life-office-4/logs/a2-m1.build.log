@@ -1,0 +1,10 @@
+a2-m1 build started 2026-11-26T12:23:26Z
+For more information about an error, try `rustc --explain E0425`.
+error: could not compile `ethrex-levm` (lib) due to 16 previous errors
+warning: build failed, waiting for other jobs to finish...
+a2-m1 build finished 2026-11-26T12:23:27Z
+a2-m1 build started 2026-11-26T12:58:12Z
+warning: the following packages contain code that will be rejected by a future version of Rust: proc-macro-error2 v2.0.1
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+  Executable tests/tests.rs (/home/user/pqx-hegota/target/a2-m1/release/deps/ethrex_tests-1ad0f0567cc1638f)
+a2-m1 build finished 2026-11-26T13:01:03Z

@@ -1,0 +1,9 @@
+label=a1-m1
+checkout=<checkouts>/ethrex-wt/pqx-a1
+branch=pqx-a1
+head=1b8a96a44bf849b7e5a445e3924724ec527fe465
+head_tree=6b0f4b3e87d92936746b420d31e2c25bebca4077
+measured_tree=6b0f4b3e87d92936746b420d31e2c25bebca4077
+uncommitted_paths=0
+copied=2026-11-26T12:42:19Z
+host=user@measurement-host

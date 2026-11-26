@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+/aggbench/target/
+# caches of test keys and signatures, and the default output directories of the campaign scripts
+/data/keys-local/
+/data/signers/
+/data/agg/
+/data/life/

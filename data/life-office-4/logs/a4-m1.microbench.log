@@ -1,0 +1,17 @@
+warning: ethrex-l2@29.0.1: could not find repository at '/home/user/pqx-hegota/src/a4-m1/crates/l2'; class=Repository (6); code=NotFound (-3)
+warning: ethrex-l2@29.0.1: VERGEN_GIT_SHA set to default
+warning: ethrex@29.0.1: could not find repository at '/home/user/pqx-hegota/src/a4-m1/cmd/ethrex'; class=Repository (6); code=NotFound (-3)
+warning: ethrex@29.0.1: VERGEN_GIT_BRANCH set to default
+warning: ethrex@29.0.1: VERGEN_GIT_SHA set to default
+    Finished `release` profile [optimized] target(s) in 0.29s
+warning: the following packages contain code that will be rejected by a future version of Rust: proc-macro-error2 v2.0.1
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+     Running tests/tests.rs (/home/user/pqx-hegota/target/a4-m1/release/deps/ethrex_tests-1ad0f0567cc1638f)
+
+running 1 test
+test pqx::lifecycle::verification_microbenchmark ... pqx: meta written to /home/user/pqx-hegota/data/life/.step.1487189/a4-m1.meta.1795699635-1556140.json
+pqx: leanSPHINCS verification micro-benchmark written
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1458 filtered out; finished in 0.97s
+

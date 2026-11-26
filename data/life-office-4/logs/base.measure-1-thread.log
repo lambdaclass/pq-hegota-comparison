@@ -1,0 +1,31 @@
+warning: ethrex-l2@29.0.1: could not find repository at '/home/user/pqx-hegota/src/base/crates/l2'; class=Repository (6); code=NotFound (-3)
+warning: ethrex-l2@29.0.1: VERGEN_GIT_SHA set to default
+warning: ethrex@29.0.1: could not find repository at '/home/user/pqx-hegota/src/base/cmd/ethrex'; class=Repository (6); code=NotFound (-3)
+warning: ethrex@29.0.1: VERGEN_GIT_BRANCH set to default
+warning: ethrex@29.0.1: VERGEN_GIT_SHA set to default
+    Finished `release` profile [optimized] target(s) in 0.31s
+     Running tests/tests.rs (/home/user/pqx-hegota/target/base/release/deps/ethrex_tests-3a2025e60a4e5611)
+
+running 1 test
+test pqx::lifecycle::measure ... pqx: meta written to /home/user/pqx-hegota/data/life/.step.1214911/base-m0.meta.1795697301-1267241.json
+pqx: Baseline transfer n=256: preparing 256 transactions
+pqx: Baseline transfer n=256: included 256 of 256, block 47247 bytes, gas 6665728
+pqx: Baseline transfer n=max: preparing 7689 transactions
+pqx: Baseline transfer n=max: included 7677 of 7689, block 1397872 bytes, gas 199893726
+pqx: Baseline contract_call n=256: preparing 256 transactions
+pqx: Baseline contract_call n=256: included 256 of 256, block 48016 bytes, gas 25067520
+pqx: Baseline contract_call n=max: preparing 2050 transactions
+pqx: Baseline contract_call n=max: included 2041 of 2050, block 378243 bytes, gas 199854720
+pqx: two_claims is not supported: the default code of an account without code accepts one secp256k1 signature
+pqx: Baseline eip1559_transfer n=256: preparing 256 transactions
+pqx: Baseline eip1559_transfer n=256: included 256 of 256, block 29320 bytes, gas 5376000
+pqx: Baseline eip1559_transfer n=max: preparing 9531 transactions
+pqx: Baseline eip1559_transfer n=max: included 9521 of 9531, block 1066897 bytes, gas 199941000
+pqx: Baseline eip1559_contract_call n=256: preparing 256 transactions
+pqx: Baseline eip1559_contract_call n=256: included 256 of 256, block 29581 bytes, gas 25067520
+pqx: Baseline eip1559_contract_call n=max: preparing 2050 transactions
+pqx: Baseline eip1559_contract_call n=max: included 2040 of 2050, block 231152 bytes, gas 199756800
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1427 filtered out; finished in 125.47s
+

@@ -1,0 +1,9 @@
+label=a3-m1
+checkout=<checkouts>/ethrex-wt/eip-8141-leansphincs-signature-list
+branch=eip-8141-leansphincs-signature-list
+head=ba032e3075b62201fe45e9c47b0fa8020ad333a0
+head_tree=a68e58fdb1c80ca795796ac3d25dda6a66d4fbfd
+measured_tree=a68e58fdb1c80ca795796ac3d25dda6a66d4fbfd
+uncommitted_paths=0
+copied=2026-11-26T12:42:21Z
+host=user@measurement-host

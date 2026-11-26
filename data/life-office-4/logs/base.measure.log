@@ -1,0 +1,63 @@
+warning: ethrex-l2@29.0.1: could not find repository at '/home/user/pqx-hegota/src/base/crates/l2'; class=Repository (6); code=NotFound (-3)
+warning: ethrex-l2@29.0.1: VERGEN_GIT_SHA set to default
+warning: ethrex@29.0.1: could not find repository at '/home/user/pqx-hegota/src/base/cmd/ethrex'; class=Repository (6); code=NotFound (-3)
+warning: ethrex@29.0.1: VERGEN_GIT_BRANCH set to default
+warning: ethrex@29.0.1: VERGEN_GIT_SHA set to default
+    Finished `release` profile [optimized] target(s) in 0.27s
+     Running tests/tests.rs (/home/user/pqx-hegota/target/base/release/deps/ethrex_tests-3a2025e60a4e5611)
+
+running 1 test
+test pqx::lifecycle::measure ... pqx: meta written to /home/user/pqx-hegota/data/life/.step.1214911/base-m0.meta.1795697146-1239672.json
+pqx: Baseline transfer n=1: preparing 1 transactions
+pqx: Baseline transfer n=1: included 1 of 1, block 835 bytes, gas 26038
+pqx: Baseline transfer n=16: preparing 16 transactions
+pqx: Baseline transfer n=16: included 16 of 16, block 3567 bytes, gas 416608
+pqx: Baseline transfer n=64: preparing 64 transactions
+pqx: Baseline transfer n=64: included 64 of 64, block 12303 bytes, gas 1666432
+pqx: Baseline transfer n=128: preparing 128 transactions
+pqx: Baseline transfer n=128: included 128 of 128, block 23951 bytes, gas 3332864
+pqx: Baseline transfer n=256: preparing 256 transactions
+pqx: Baseline transfer n=256: included 256 of 256, block 47247 bytes, gas 6665728
+pqx: Baseline transfer n=max: preparing 7689 transactions
+pqx: Baseline transfer n=max: included 7677 of 7689, block 1397872 bytes, gas 199893726
+pqx: Baseline contract_call n=1: preparing 1 transactions
+pqx: Baseline contract_call n=1: included 1 of 1, block 839 bytes, gas 97920
+pqx: Baseline contract_call n=16: preparing 16 transactions
+pqx: Baseline contract_call n=16: included 16 of 16, block 3615 bytes, gas 1566720
+pqx: Baseline contract_call n=64: preparing 64 transactions
+pqx: Baseline contract_call n=64: included 64 of 64, block 12495 bytes, gas 6266880
+pqx: Baseline contract_call n=128: preparing 128 transactions
+pqx: Baseline contract_call n=128: included 128 of 128, block 24335 bytes, gas 12533760
+pqx: Baseline contract_call n=256: preparing 256 transactions
+pqx: Baseline contract_call n=256: included 256 of 256, block 48016 bytes, gas 25067520
+pqx: Baseline contract_call n=max: preparing 2050 transactions
+pqx: Baseline contract_call n=max: included 2041 of 2050, block 378243 bytes, gas 199854720
+pqx: two_claims is not supported: the default code of an account without code accepts one secp256k1 signature
+pqx: Baseline eip1559_transfer n=1: preparing 1 transactions
+pqx: Baseline eip1559_transfer n=1: included 1 of 1, block 765 bytes, gas 21000
+pqx: Baseline eip1559_transfer n=16: preparing 16 transactions
+pqx: Baseline eip1559_transfer n=16: included 16 of 16, block 2446 bytes, gas 336000
+pqx: Baseline eip1559_transfer n=64: preparing 64 transactions
+pqx: Baseline eip1559_transfer n=64: included 64 of 64, block 7820 bytes, gas 1344000
+pqx: Baseline eip1559_transfer n=128: preparing 128 transactions
+pqx: Baseline eip1559_transfer n=128: included 128 of 128, block 14987 bytes, gas 2688000
+pqx: Baseline eip1559_transfer n=256: preparing 256 transactions
+pqx: Baseline eip1559_transfer n=256: included 256 of 256, block 29320 bytes, gas 5376000
+pqx: Baseline eip1559_transfer n=max: preparing 9531 transactions
+pqx: Baseline eip1559_transfer n=max: included 9521 of 9531, block 1066897 bytes, gas 199941000
+pqx: Baseline eip1559_contract_call n=1: preparing 1 transactions
+pqx: Baseline eip1559_contract_call n=1: included 1 of 1, block 767 bytes, gas 97920
+pqx: Baseline eip1559_contract_call n=16: preparing 16 transactions
+pqx: Baseline eip1559_contract_call n=16: included 16 of 16, block 2463 bytes, gas 1566720
+pqx: Baseline eip1559_contract_call n=64: preparing 64 transactions
+pqx: Baseline eip1559_contract_call n=64: included 64 of 64, block 7887 bytes, gas 6266880
+pqx: Baseline eip1559_contract_call n=128: preparing 128 transactions
+pqx: Baseline eip1559_contract_call n=128: included 128 of 128, block 15119 bytes, gas 12533760
+pqx: Baseline eip1559_contract_call n=256: preparing 256 transactions
+pqx: Baseline eip1559_contract_call n=256: included 256 of 256, block 29581 bytes, gas 25067520
+pqx: Baseline eip1559_contract_call n=max: preparing 2050 transactions
+pqx: Baseline eip1559_contract_call n=max: included 2040 of 2050, block 231152 bytes, gas 199756800
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1427 filtered out; finished in 124.35s
+

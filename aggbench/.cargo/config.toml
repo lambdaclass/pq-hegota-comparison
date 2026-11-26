@@ -1,0 +1,3 @@
+# leanVM builds with the host's instruction set, and so does this benchmark.
+[target.'cfg(all())']
+rustflags = ["-C", "target-cpu=native"]

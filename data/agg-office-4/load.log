@@ -1,0 +1,34 @@
+2026-11-26T03:08:31Z clean exit=0 load=[0.80 2.49 1.94] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1065815.jsonl --n 1 --iterations 30 --warmup 2
+2026-11-26T03:10:14Z clean exit=0 load=[0.16 1.76 1.73] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1065815.jsonl --n 2 --iterations 30 --warmup 2
+2026-11-26T03:11:57Z clean exit=0 load=[0.07 1.27 1.56] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1065815.jsonl --n 4 --iterations 30 --warmup 2
+2026-11-26T03:13:40Z clean exit=0 load=[0.19 0.95 1.41] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1065815.jsonl --n 8 --iterations 30 --warmup 2
+2026-11-26T03:15:25Z clean exit=0 load=[1.22 0.96 1.35] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1065815.jsonl --n 16 --iterations 30 --warmup 2
+2026-11-26T03:17:12Z clean exit=0 load=[0.28 0.70 1.21] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1065815.jsonl --n 32 --iterations 30 --warmup 2
+2026-11-26T03:19:01Z clean exit=0 load=[1.55 0.96 1.24] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1065815.jsonl --n 64 --iterations 30 --warmup 2
+2026-11-26T03:20:54Z clean exit=0 load=[2.82 1.21 1.27] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1065815.jsonl --n 128 --iterations 30 --warmup 2
+2026-11-26T03:22:58Z DISCARDED exit=0 foreign=1 load=[3.37 1.76 1.45] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1065815.jsonl --n 256 --iterations 30 --warmup 2
+2026-11-26T03:25:02Z DISCARDED exit=0 foreign=1 load=[2.76 1.90 1.53] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1065815.jsonl --n 256 --iterations 30 --warmup 2
+2026-11-26T03:27:06Z DISCARDED exit=0 foreign=1 load=[3.21 2.11 1.63] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1065815.jsonl --n 256 --iterations 30 --warmup 2
+2026-11-26T03:29:09Z clean exit=0 load=[3.04 2.33 1.76] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1065815.jsonl --n 256 --iterations 30 --warmup 2
+2026-11-26T03:31:34Z DISCARDED exit=0 foreign=1 load=[5.30 3.27 2.17] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1065815.jsonl --n 512 --iterations 30 --warmup 2
+2026-11-26T03:33:59Z DISCARDED exit=0 foreign=1 load=[4.48 3.57 2.43] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1065815.jsonl --n 512 --iterations 30 --warmup 2
+2026-11-26T03:36:24Z DISCARDED exit=0 foreign=1 load=[5.81 4.04 2.74] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1065815.jsonl --n 512 --iterations 30 --warmup 2
+2026-11-26T03:38:48Z DISCARDED exit=0 foreign=1 load=[4.51 4.03 2.90] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1065815.jsonl --n 512 --iterations 30 --warmup 2
+2026-11-26T03:41:12Z DISCARDED exit=0 foreign=1 load=[4.23 4.00 3.03] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1065815.jsonl --n 512 --iterations 30 --warmup 2
+2026-11-26T03:43:44Z clean exit=0 load=[3.83 3.82 3.09] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1076772.jsonl --n 512 --iterations 30 --warmup 2
+2026-11-26T03:46:57Z clean exit=0 load=[12.56 7.60 4.66] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1076772.jsonl --n 1024 --iterations 30 --warmup 2
+2026-11-26T03:51:38Z clean exit=0 load=[9.48 8.46 5.72] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1076772.jsonl --n 2048 --iterations 30 --warmup 2
+2026-11-26T03:59:14Z clean exit=0 load=[11.90 10.51 7.66] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1076772.jsonl --n 4096 --iterations 30 --warmup 2
+2026-11-26T04:04:12Z clean exit=0 load=[11.53 9.76 7.97] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1076772.jsonl --n 2048 --leaf 128 --iterations 30 --warmup 1
+2026-11-26T04:08:50Z clean exit=0 load=[10.74 9.70 8.32] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1076772.jsonl --n 2048 --leaf 256 --iterations 30 --warmup 1
+2026-11-26T04:13:21Z clean exit=0 load=[10.87 9.61 8.53] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1076772.jsonl --n 2048 --leaf 1024 --iterations 30 --warmup 1
+2026-11-26T04:18:05Z clean exit=0 load=[10.04 8.83 8.38] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1076772.jsonl --n 2048 --leaf 2048 --iterations 30 --warmup 1
+2026-11-26T04:20:33Z clean exit=0 load=[7.94 7.70 7.97] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1076772.jsonl --n 512 --leaf-rate 2 --node-rate 2 --iterations 30 --warmup 1
+2026-11-26T04:23:19Z clean exit=0 load=[7.27 7.18 7.69] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1076772.jsonl --n 512 --leaf-rate 3 --node-rate 3 --iterations 30 --warmup 1
+2026-11-26T04:26:41Z clean exit=0 load=[9.49 7.90 7.82] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1076772.jsonl --n 512 --leaf-rate 4 --node-rate 4 --iterations 30 --warmup 1
+2026-11-26T04:28:30Z clean exit=0 load=[2.07 5.64 7.01] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1076772.jsonl --n 512 --iterations 10 --warmup 1
+2026-11-26T04:29:58Z clean exit=0 load=[1.70 4.52 6.47] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1076772.jsonl --n 512 --iterations 10 --warmup 1
+2026-11-26T04:31:17Z clean exit=0 load=[1.80 3.84 6.08] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1076772.jsonl --n 512 --iterations 10 --warmup 1
+2026-11-26T04:32:31Z clean exit=0 load=[2.62 3.52 5.79] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1076772.jsonl --n 512 --iterations 10 --warmup 1
+2026-11-26T04:33:42Z clean exit=0 load=[2.71 3.27 5.51] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1076772.jsonl --n 512 --iterations 10 --warmup 1
+2026-11-26T04:41:23Z clean exit=0 load=[12.02 10.14 7.94] ./aggbench/target/release/aggbench --cache data/signers --out data/agg/.run.1076772.jsonl --n 4096 --leaf-rate 1 --node-rate 3 --iterations 30 --warmup 1

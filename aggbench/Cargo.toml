@@ -1,0 +1,24 @@
+[package]
+name = "aggbench"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# Standalone benchmark of the aggregation backend every milestone-2 variant uses:
+# leanVM's recursive aggregation of leanSPHINCS signatures, at the revision the
+# execution clients' leanSPHINCS verifier comes from.
+
+[dependencies]
+lean_vm = { git = "https://github.com/leanEthereum/leanVM", rev = "92a97c919b2f2d6fe09853090b6b23f781ecec07" }
+libc = "0.2"
+
+[features]
+default = ["experimental_prover"]
+# The prover with leanVM's latest optimizations. Without it the stable prover runs.
+# Both produce the same proofs, byte for byte.
+experimental_prover = ["lean_vm/experimental_prover"]
+
+# leanVM's own release profile.
+[profile.release]
+lto = "thin"
+codegen-units = 1

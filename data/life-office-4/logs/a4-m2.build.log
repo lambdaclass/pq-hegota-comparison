@@ -1,0 +1,5 @@
+a4-m2 build started 2026-11-26T14:07:52Z
+warning: the following packages contain code that will be rejected by a future version of Rust: proc-macro-error2 v2.0.1
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+  Executable tests/tests.rs (/home/user/pqx-hegota/target/a4-m2/release/deps/ethrex_tests-7f55fea095ce3129)
+a4-m2 build finished 2026-11-26T14:10:52Z

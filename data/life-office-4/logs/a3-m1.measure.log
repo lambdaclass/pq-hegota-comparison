@@ -1,0 +1,76 @@
+warning: ethrex-l2@29.0.1: could not find repository at '/home/user/pqx-hegota/src/a3-m1/crates/l2'; class=Repository (6); code=NotFound (-3)
+warning: ethrex-l2@29.0.1: VERGEN_GIT_SHA set to default
+warning: ethrex@29.0.1: could not find repository at '/home/user/pqx-hegota/src/a3-m1/cmd/ethrex'; class=Repository (6); code=NotFound (-3)
+warning: ethrex@29.0.1: VERGEN_GIT_BRANCH set to default
+warning: ethrex@29.0.1: VERGEN_GIT_SHA set to default
+    Finished `release` profile [optimized] target(s) in 0.28s
+warning: the following packages contain code that will be rejected by a future version of Rust: proc-macro-error2 v2.0.1
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+     Running tests/tests.rs (/home/user/pqx-hegota/target/a3-m1/release/deps/ethrex_tests-6bcecbbd2e427778)
+
+running 1 test
+test pqx::lifecycle::measure ... pqx: meta written to /home/user/pqx-hegota/data/life/.step.1214911/a3-m1.meta.1795698538-1441755.json
+pqx: Alternative 3 transfer n=1: preparing 1 transactions
+pqx: Alternative 3 transfer n=1: included 1 of 1, block 8579 bytes, gas 521026
+pqx: Alternative 3 transfer n=16: preparing 16 transactions
+pqx: Alternative 3 transfer n=16: included 16 of 16, block 126917 bytes, gas 8336416
+pqx: Alternative 3 transfer n=64: preparing 64 transactions
+pqx: Alternative 3 transfer n=64: included 64 of 64, block 505590 bytes, gas 33345592
+pqx: Alternative 3 transfer n=128: preparing 128 transactions
+pqx: Alternative 3 transfer n=128: included 128 of 128, block 1010486 bytes, gas 66691112
+pqx: Alternative 3 transfer n=256: preparing 256 transactions
+pqx: Alternative 3 transfer n=256: included 256 of 256, block 2020278 bytes, gas 133382248
+pqx: Alternative 3 transfer n=max: preparing 391 transactions
+pqx: Alternative 3 transfer n=max: included 383 of 391, block 3022181 bytes, gas 199552382
+pqx: Alternative 3 contract_call n=1: preparing 1 transactions
+pqx: Alternative 3 contract_call n=1: included 1 of 1, block 8582 bytes, gas 527131
+pqx: Alternative 3 contract_call n=16: preparing 16 transactions
+pqx: Alternative 3 contract_call n=16: included 16 of 16, block 126965 bytes, gas 8434096
+pqx: Alternative 3 contract_call n=64: preparing 64 transactions
+pqx: Alternative 3 contract_call n=64: included 64 of 64, block 505782 bytes, gas 33736312
+pqx: Alternative 3 contract_call n=128: preparing 128 transactions
+pqx: Alternative 3 contract_call n=128: included 128 of 128, block 1010870 bytes, gas 67472552
+pqx: Alternative 3 contract_call n=256: preparing 256 transactions
+pqx: Alternative 3 contract_call n=256: included 256 of 256, block 2021046 bytes, gas 134945128
+pqx: Alternative 3 contract_call n=max: preparing 387 transactions
+pqx: Alternative 3 contract_call n=max: included 379 of 387, block 2991762 bytes, gas 199782073
+pqx: Alternative 3 two_claims n=1: preparing 1 transactions
+pqx: Alternative 3 two_claims n=1: included 1 of 1, block 16360 bytes, gas 1019946
+pqx: Alternative 3 two_claims n=16: preparing 16 transactions
+pqx: Alternative 3 two_claims n=16: included 16 of 16, block 251413 bytes, gas 16319124
+pqx: Alternative 3 two_claims n=64: preparing 64 transactions
+pqx: Alternative 3 two_claims n=64: included 64 of 64, block 1003574 bytes, gas 65276388
+pqx: Alternative 3 two_claims n=128: preparing 128 transactions
+pqx: Alternative 3 two_claims n=128: included 128 of 128, block 2006454 bytes, gas 130552716
+pqx: Alternative 3 two_claims n=256: preparing 256 transactions
+pqx: Alternative 3 two_claims n=256: does not fit, the builder included 195 of 256
+pqx: Alternative 3 two_claims n=max: preparing 204 transactions
+pqx: Alternative 3 two_claims n=max: included 195 of 204, block 3056344 bytes, gas 198888942
+pqx: Alternative 3 eip1559_transfer n=1: preparing 1 transactions
+pqx: Alternative 3 eip1559_transfer n=1: included 1 of 1, block 799 bytes, gas 21000
+pqx: Alternative 3 eip1559_transfer n=16: preparing 16 transactions
+pqx: Alternative 3 eip1559_transfer n=16: included 16 of 16, block 2480 bytes, gas 336000
+pqx: Alternative 3 eip1559_transfer n=64: preparing 64 transactions
+pqx: Alternative 3 eip1559_transfer n=64: included 64 of 64, block 7854 bytes, gas 1344000
+pqx: Alternative 3 eip1559_transfer n=128: preparing 128 transactions
+pqx: Alternative 3 eip1559_transfer n=128: included 128 of 128, block 15021 bytes, gas 2688000
+pqx: Alternative 3 eip1559_transfer n=256: preparing 256 transactions
+pqx: Alternative 3 eip1559_transfer n=256: included 256 of 256, block 29354 bytes, gas 5376000
+pqx: Alternative 3 eip1559_transfer n=max: preparing 9531 transactions
+pqx: Alternative 3 eip1559_transfer n=max: included 9521 of 9531, block 1066931 bytes, gas 199941000
+pqx: Alternative 3 eip1559_contract_call n=1: preparing 1 transactions
+pqx: Alternative 3 eip1559_contract_call n=1: included 1 of 1, block 801 bytes, gas 97920
+pqx: Alternative 3 eip1559_contract_call n=16: preparing 16 transactions
+pqx: Alternative 3 eip1559_contract_call n=16: included 16 of 16, block 2497 bytes, gas 1566720
+pqx: Alternative 3 eip1559_contract_call n=64: preparing 64 transactions
+pqx: Alternative 3 eip1559_contract_call n=64: included 64 of 64, block 7921 bytes, gas 6266880
+pqx: Alternative 3 eip1559_contract_call n=128: preparing 128 transactions
+pqx: Alternative 3 eip1559_contract_call n=128: included 128 of 128, block 15153 bytes, gas 12533760
+pqx: Alternative 3 eip1559_contract_call n=256: preparing 256 transactions
+pqx: Alternative 3 eip1559_contract_call n=256: included 256 of 256, block 29615 bytes, gas 25067520
+pqx: Alternative 3 eip1559_contract_call n=max: preparing 2050 transactions
+pqx: Alternative 3 eip1559_contract_call n=max: included 2040 of 2050, block 231186 bytes, gas 199756800
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1452 filtered out; finished in 105.48s
+

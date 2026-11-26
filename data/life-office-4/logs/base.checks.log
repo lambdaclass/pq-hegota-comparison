@@ -1,0 +1,45 @@
+warning: ethrex-l2@29.0.1: could not find repository at '/home/user/pqx-hegota/src/base/crates/l2'; class=Repository (6); code=NotFound (-3)
+warning: ethrex-l2@29.0.1: VERGEN_GIT_SHA set to default
+warning: ethrex@29.0.1: could not find repository at '/home/user/pqx-hegota/src/base/cmd/ethrex'; class=Repository (6); code=NotFound (-3)
+warning: ethrex@29.0.1: VERGEN_GIT_BRANCH set to default
+warning: ethrex@29.0.1: VERGEN_GIT_SHA set to default
+    Finished `release` profile [optimized] target(s) in 0.27s
+     Running tests/tests.rs (/home/user/pqx-hegota/target/base/release/deps/ethrex_tests-3a2025e60a4e5611)
+
+running 12 tests
+pqx-migration | Baseline | not applicable: the baseline is the reference chain, not a scheme to migrate to
+test pqx::checks::externally_owned_account_migrates_and_sends_an_authorized_transaction ... ok
+pqx-negative | Baseline | declared and supplied do not match | Pool | entry naming another signer than the one that signed | refused: BadParams("Invalid frame transaction signature")
+pqx-negative | Baseline | missing signature | Pool | empty signature list | refused: BadParams("Frame transaction validation-prefix simulation failed: validation prefix frame reverted")
+pqx-negative | Baseline | malformed or truncated signature | Pool | signature one byte short | refused: BadParams("Invalid frame transaction signature")
+pqx-negative | Baseline | signature of another key | Pool | signed with another key | refused: BadParams("Invalid frame transaction signature")
+pqx-negative | Baseline | invalid signature | Pool | one bit of the signature flipped | refused: BadParams("Invalid frame transaction signature")
+test pqx::checks::pool_rejects_a_declaration_that_does_not_match_what_is_supplied ... ok
+test pqx::checks::pool_rejects_a_malformed_signature ... ok
+test pqx::checks::pool_rejects_a_missing_signature ... ok
+test pqx::checks::pool_rejects_an_invalid_signature ... ok
+test pqx::checks::pool_rejects_a_signature_of_another_key ... ok
+pqx-negative | Baseline | declared and supplied do not match | Block | entry naming another signer than the one that signed | refused by add_block: InvalidBlock(InvalidTransaction("Invalid frame transaction: signature validation failed"))
+pqx-negative | Baseline | invalid signature | Block | one bit of the signature flipped | refused by add_block: InvalidBlock(InvalidTransaction("Invalid frame transaction: signature validation failed"))
+pqx-negative | Baseline | malformed or truncated signature | Block | signature one byte short | refused by add_block: InvalidBlock(InvalidTransaction("Invalid frame transaction: signature validation failed"))
+pqx-negative | Baseline | declared and supplied do not match | Block | entry naming another signer than the one that signed | refused by add_block_pipeline: InvalidBlock(InvalidTransaction("Invalid frame transaction: signature validation failed"))
+test pqx::checks::import_rejects_a_block_whose_declarations_do_not_match_what_it_carries ... ok
+pqx-negative | Baseline | malformed or truncated signature | Block | signature one byte short | refused by add_block_pipeline: InvalidBlock(InvalidTransaction("Invalid frame transaction: signature validation failed"))
+pqx-negative | Baseline | invalid signature | Block | one bit of the signature flipped | refused by add_block_pipeline: InvalidBlock(InvalidTransaction("Invalid frame transaction: signature validation failed"))
+test pqx::checks::import_rejects_a_block_with_a_malformed_signature ... ok
+test pqx::checks::import_rejects_a_block_with_an_invalid_signature ... ok
+pqx-check | Baseline | transfer | 2 transactions admitted, built and imported on both paths, block gas 52076
+pqx-negative | Baseline | signature of another key | Block | signed with another key | refused by add_block: InvalidBlock(InvalidTransaction("Invalid frame transaction: signature validation failed"))
+pqx-negative | Baseline | signature of another key | Block | signed with another key | refused by add_block_pipeline: InvalidBlock(InvalidTransaction("Invalid frame transaction: signature validation failed"))
+test pqx::checks::import_rejects_a_block_with_a_signature_of_another_key ... ok
+pqx-negative | Baseline | missing signature | Block | empty signature list | refused by add_block: InvalidBlock(InvalidTransaction("Invalid frame transaction: VERIFY frame did not call APPROVE or payer not approved"))
+pqx-negative | Baseline | missing signature | Block | empty signature list | refused by add_block_pipeline: InvalidBlock(InvalidTransaction("Invalid frame transaction: VERIFY frame did not call APPROVE or payer not approved"))
+test pqx::checks::import_rejects_a_block_with_a_missing_signature ... ok
+pqx-check | Baseline | contract_call | 2 transactions admitted, built and imported on both paths, block gas 195840
+pqx-check | Baseline | two_claims | not supported: the default code of an account without code accepts one secp256k1 signature
+pqx-check | Baseline | eip1559_transfer | 2 transactions admitted, built and imported on both paths, block gas 42000
+pqx-check | Baseline | eip1559_contract_call | 2 transactions admitted, built and imported on both paths, block gas 195840
+test pqx::checks::every_supported_workload_goes_from_submission_to_import ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 1416 filtered out; finished in 0.16s
+

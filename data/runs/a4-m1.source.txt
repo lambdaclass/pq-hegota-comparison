@@ -1,0 +1,9 @@
+label=a4-m1
+checkout=<checkouts>/ethrex-wt/eip-8141-segregated-claims
+branch=eip-8141-segregated-claims
+head=4e36b45f5a32cfddeec9a4251365df57f447c972
+head_tree=06079b5212213012e1d5ed128b0abdf140ffc414
+measured_tree=06079b5212213012e1d5ed128b0abdf140ffc414
+uncommitted_paths=0
+copied=2026-11-26T13:16:33Z
+host=user@measurement-host

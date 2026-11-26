@@ -1,0 +1,95 @@
+{
+  "build": {
+    "cargo": "cargo 1.93.0 (083ac5135 2025-12-15)",
+    "cargo_config": "[target.x86_64-unknown-linux-gnu]\nrustflags = [\n    \"-Ctarget-cpu=x86-64-v3\",\n    \"-Ctarget-feature=+avx2,+sse2,+ssse3,+sse4.1,+sse4.2,+bmi1,+lzcnt,+pclmulqdq\",\n]\n",
+    "debug_assertions": false,
+    "encoded_rustflags_at_compile_time": null,
+    "profile": "release",
+    "release_profile_in_manifest": "[profile.release]\nopt-level = 3\nlto = \"thin\"\ncodegen-units = 1",
+    "rustc": "rustc 1.93.0 (254b59607 2026-01-19)\nbinary: rustc\ncommit-hash: 254b59607d4417e9dffbc307138ae5c86280fe4c\ncommit-date: 2026-01-19\nhost: x86_64-unknown-linux-gnu\nrelease: 1.93.0\nLLVM version: 21.1.8",
+    "rustflags_at_compile_time": "-C target-cpu=native",
+    "target_features_compiled_in": [
+      "avx2",
+      "avx512f",
+      "bmi2",
+      "sha",
+      "aes"
+    ]
+  },
+  "identity": {
+    "alternative": "Baseline",
+    "alternative_id": "base",
+    "milestone": 0,
+    "proposal": "EIP-8141 default code with a secp256k1 signature",
+    "signature_scheme": "secp256k1"
+  },
+  "machine": {
+    "arch": "x86_64",
+    "cpu": "AMD Ryzen 9 9950X3D 16-Core Processor",
+    "kernel": "Linux 6.12.113+deb13-amd64 x86_64",
+    "logical_cores": 32,
+    "memory_bytes": 64967741440,
+    "os": "linux",
+    "physical_cores": 16
+  },
+  "run_id": "1795697457-1276821",
+  "schema": 1,
+  "settings": {
+    "verify_batch": 256,
+    "verify_batch_iterations": 30,
+    "verify_distinct_signatures": 16,
+    "verify_samples": 1000,
+    "verify_threads": 32
+  },
+  "source": {
+    "adapter_rs_keccak256_at_compile_time": "0xd358c2b12412c6b1304bd67bd3dc97d494768ee83d2facb6a059b0219a2e0b39",
+    "adapter_rs_sha256": "3fc8bd8dda7c1fb4c1d52d551f372bbac38fe778ab6342ae8b7b5ab765c6ae19",
+    "branch": null,
+    "checks_rs_sha256": "48d4e610594f7cbe34a904035a38f0bef6c52811b2a1803fa594372692964d5f",
+    "commit": null,
+    "lifecycle_rs_keccak256_at_compile_time": "0x969dbd9e1f9d4124f61fc69ed1805e453529bc1cb76570caad27597cbbc3a7fe",
+    "lifecycle_rs_sha256": "6c0b7a463ee1220247a30ecb1f1c0e4001cfbf13c560a90327281af528cac025",
+    "uncommitted_changes": 0
+  },
+  "started_unix_seconds": 1795697457,
+  "threads": {
+    "RAYON_NUM_THREADS": null,
+    "add_block_execution_threads": 1,
+    "available_parallelism": 32,
+    "block_pipeline_execution_threads": 32,
+    "block_pipeline_execution_threads_note": "derived: RAYON_NUM_THREADS when positive, else the available parallelism",
+    "payload_builder_execution_threads": 1,
+    "pool_admission_threads": 1,
+    "state_root_pool_threads": 17
+  },
+  "verification": [
+    {
+      "how": "the signature list is verified once on the calling thread, before the validation prefix is simulated",
+      "stage": "pool admission"
+    },
+    {
+      "how": "the builder executes every transaction it includes, which verifies its signature list again, on the builder's thread",
+      "stage": "block construction"
+    },
+    {
+      "how": "inside the execution of each transaction, on the calling thread",
+      "stage": "block import, add_block"
+    },
+    {
+      "how": "inside the execution of each transaction, on the thread pool that executes the block's transactions (RAYON_NUM_THREADS)",
+      "stage": "block import, add_block_pipeline"
+    }
+  ],
+  "verifier": [
+    {
+      "name": "secp256k1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "version": "0.30.0"
+    },
+    {
+      "name": "secp256k1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "version": "0.31.1"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+warning: ethrex-l2@29.0.1: could not find repository at '/home/user/pqx-hegota/src/a1-m1/crates/l2'; class=Repository (6); code=NotFound (-3)
+warning: ethrex-l2@29.0.1: VERGEN_GIT_SHA set to default
+warning: ethrex@29.0.1: could not find repository at '/home/user/pqx-hegota/src/a1-m1/cmd/ethrex'; class=Repository (6); code=NotFound (-3)
+warning: ethrex@29.0.1: VERGEN_GIT_BRANCH set to default
+warning: ethrex@29.0.1: VERGEN_GIT_SHA set to default
+    Finished `release` profile [optimized] target(s) in 0.32s
+warning: the following packages contain code that will be rejected by a future version of Rust: proc-macro-error2 v2.0.1
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+     Running tests/tests.rs (/home/user/pqx-hegota/target/a1-m1/release/deps/ethrex_tests-6bcecbbd2e427778)
+
+running 12 tests
+pqx-negative | Alternative 1 | signature of another key | Pool | witness signed with another key | refused: BadParams("Witness 0 does not satisfy its dependency")
+pqx-negative | Alternative 1 | malformed or truncated signature | Pool | witness one byte short | refused: BadParams("Witness 0 does not satisfy its dependency")
+pqx-negative | Alternative 1 | missing signature | Pool | transaction submitted without the wrapper | refused: BadParams("Frame transaction has dependencies but was submitted without their witnesses")
+pqx-negative | Alternative 1 | missing signature | Pool | empty witness list | refused: BadParams("Wrapper does not state its transaction's dependencies with one witness for each")
+pqx-negative | Alternative 1 | malformed or truncated signature | Pool | witness one byte long | refused: BadParams("Witness 0 does not satisfy its dependency")
+pqx-negative | Alternative 1 | signature of another key | Pool | another key declared and signing | refused: BadParams("Frame transaction validation-prefix simulation failed: validation prefix frame reverted")
+pqx-negative | Alternative 1 | invalid signature | Pool | one bit of the witness flipped | refused: BadParams("Witness 0 does not satisfy its dependency")
+test pqx::checks::pool_rejects_a_missing_signature ... ok
+test pqx::checks::pool_rejects_a_signature_of_another_key ... ok
+test pqx::checks::pool_rejects_an_invalid_signature ... ok
+pqx-negative | Alternative 1 | declared and supplied do not match | Pool | two witnesses for one dependency | refused: BadParams("Wrapper does not state its transaction's dependencies with one witness for each")
+pqx-negative | Alternative 1 | malformed or truncated signature | Pool | empty witness | refused: BadParams("Witness 0 does not satisfy its dependency")
+test pqx::checks::pool_rejects_a_malformed_signature ... ok
+pqx-negative | Alternative 1 | declared and supplied do not match | Pool | witness for a transaction that declares no dependency | refused: BadParams("Transaction submitted with witnesses declares no dependencies")
+pqx-negative | Alternative 1 | declared and supplied do not match | Pool | wrapper from a peer stating other dependencies | refused: WrapperDependenciesMismatch: Wrapper does not state its transaction's dependencies with one witness for each
+test pqx::checks::pool_rejects_a_declaration_that_does_not_match_what_is_supplied ... ok
+pqx-negative | Alternative 1 | signature of another key | Block | witness signed with another key | refused by add_block: InvalidBlock(DependencyNotSatisfied(0))
+pqx-negative | Alternative 1 | malformed or truncated signature | Block | witness one byte short | refused by add_block: InvalidBlock(DependencyNotSatisfied(0))
+pqx-migration | Alternative 1 | EIP-7702 delegation to a migrator that stores the key and adopts the validation code with SETCODEFROM | migration gas 133110 | authorized transaction gas 523904 | old key refused with: BadParams("Transaction sender is a contract account (EIP-3607)")
+test pqx::checks::externally_owned_account_migrates_and_sends_an_authorized_transaction ... ok
+pqx-negative | Alternative 1 | declared and supplied do not match | Block | two witnesses for one dependency | refused by add_block: InvalidBlock(DependencyWitnessesCountMismatch { expected: 1, found: 2 })
+pqx-check | Alternative 1 | transfer | 2 transactions admitted, built and imported on both paths, block gas 1043610
+pqx-negative | Alternative 1 | malformed or truncated signature | Block | witness one byte short | refused by add_block_pipeline: InvalidBlock(DependencyNotSatisfied(0))
+pqx-negative | Alternative 1 | missing signature | Block | empty witness list | refused by add_block: InvalidBlock(DependencyWitnessesCountMismatch { expected: 1, found: 0 })
+pqx-negative | Alternative 1 | signature of another key | Block | witness signed with another key | refused by add_block_pipeline: InvalidBlock(DependencyNotSatisfied(0))
+pqx-negative | Alternative 1 | invalid signature | Block | one bit of the witness flipped | refused by add_block: InvalidBlock(DependencyNotSatisfied(0))
+test pqx::checks::import_rejects_a_block_with_a_signature_of_another_key ... ok
+pqx-negative | Alternative 1 | declared and supplied do not match | Block | two witnesses for one dependency | refused by add_block_pipeline: InvalidBlock(DependencyWitnessesCountMismatch { expected: 1, found: 2 })
+pqx-negative | Alternative 1 | malformed or truncated signature | Block | witness one byte long | refused by add_block: InvalidBlock(DependencyNotSatisfied(0))
+pqx-negative | Alternative 1 | missing signature | Block | empty witness list | refused by add_block_pipeline: InvalidBlock(DependencyWitnessesCountMismatch { expected: 1, found: 0 })
+test pqx::checks::import_rejects_a_block_with_a_missing_signature ... ok
+pqx-negative | Alternative 1 | invalid signature | Block | one bit of the witness flipped | refused by add_block_pipeline: InvalidBlock(DependencyNotSatisfied(0))
+pqx-negative | Alternative 1 | declared and supplied do not match | Block | header commitment that is not the witness list's | refused by add_block_pipeline: InvalidBlock(InvalidBody(DependencyWitnessesHashNotMatch))
+test pqx::checks::import_rejects_a_block_with_an_invalid_signature ... ok
+pqx-negative | Alternative 1 | malformed or truncated signature | Block | witness one byte long | refused by add_block_pipeline: InvalidBlock(DependencyNotSatisfied(0))
+test pqx::checks::import_rejects_a_block_whose_declarations_do_not_match_what_it_carries ... ok
+pqx-negative | Alternative 1 | malformed or truncated signature | Block | empty witness | refused by add_block: InvalidBlock(DependencyNotSatisfied(0))
+pqx-negative | Alternative 1 | malformed or truncated signature | Block | empty witness | refused by add_block_pipeline: InvalidBlock(DependencyNotSatisfied(0))
+test pqx::checks::import_rejects_a_block_with_a_malformed_signature ... ok
+pqx-check | Alternative 1 | contract_call | 2 transactions admitted, built and imported on both paths, block gas 1055820
+pqx-check | Alternative 1 | two_claims | 2 transactions admitted, built and imported on both paths, block gas 2045122
+pqx-check | Alternative 1 | eip1559_transfer | 2 transactions admitted, built and imported on both paths, block gas 42000
+pqx-check | Alternative 1 | eip1559_contract_call | 2 transactions admitted, built and imported on both paths, block gas 195840
+test pqx::checks::every_supported_workload_goes_from_submission_to_import ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 1439 filtered out; finished in 0.18s
+

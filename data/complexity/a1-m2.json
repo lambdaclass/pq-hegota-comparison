@@ -1,0 +1,237 @@
+{
+ "label": "A1 M2 without the fork commit",
+ "method": "lines of the milestone-1 head to the branch tip, measurement harness excluded, minus the lines of the commit that adds the IStar fork, per category and component",
+ "base": "897a4fc9ecd869a8b86e99167fef46404ab1c50b",
+ "head": "4bf8a36b8d0312aefe4771a943c8817a94067f64",
+ "fork_commit": "d55b5494761f0aacab331aa3760cd2c6be0fb1e7",
+ "rows": [
+  {
+   "category": "build configuration",
+   "component": "-",
+   "added": 6,
+   "deleted": 1,
+   "changed": 7
+  },
+  {
+   "category": "documentation",
+   "component": "-",
+   "added": 131,
+   "deleted": 9,
+   "changed": 140
+  },
+  {
+   "category": "generated or lock",
+   "component": "-",
+   "added": 402,
+   "deleted": 0,
+   "changed": 402
+  },
+  {
+   "category": "production",
+   "component": "Block construction",
+   "added": 167,
+   "deleted": 21,
+   "changed": 188
+  },
+  {
+   "category": "production",
+   "component": "Block format and commitments",
+   "added": 253,
+   "deleted": 7,
+   "changed": 260
+  },
+  {
+   "category": "production",
+   "component": "Block validation",
+   "added": 156,
+   "deleted": 3,
+   "changed": 159
+  },
+  {
+   "category": "production",
+   "component": "Cryptographic integration",
+   "added": 150,
+   "deleted": 0,
+   "changed": 150
+  },
+  {
+   "category": "production",
+   "component": "EVM, opcodes and precompiles",
+   "added": 61,
+   "deleted": 21,
+   "changed": 82
+  },
+  {
+   "category": "production",
+   "component": "Engine API",
+   "added": 105,
+   "deleted": 16,
+   "changed": 121
+  },
+  {
+   "category": "production",
+   "component": "Mempool",
+   "added": 18,
+   "deleted": 8,
+   "changed": 26
+  },
+  {
+   "category": "production",
+   "component": "Other (blockchain.rs)",
+   "added": 1,
+   "deleted": 0,
+   "changed": 1
+  },
+  {
+   "category": "production",
+   "component": "Other (error types)",
+   "added": 10,
+   "deleted": 0,
+   "changed": 10
+  },
+  {
+   "category": "production",
+   "component": "Other (stateless guest)",
+   "added": 1,
+   "deleted": 0,
+   "changed": 1
+  },
+  {
+   "category": "production",
+   "component": "RPC (submission and queries)",
+   "added": 43,
+   "deleted": 5,
+   "changed": 48
+  },
+  {
+   "category": "production",
+   "component": "Transaction types and serialization",
+   "added": 45,
+   "deleted": 4,
+   "changed": 49
+  },
+  {
+   "category": "production",
+   "component": "Transaction validation",
+   "added": 58,
+   "deleted": 12,
+   "changed": 70
+  },
+  {
+   "category": "tests",
+   "component": "Block format and commitments",
+   "added": 354,
+   "deleted": 0,
+   "changed": 354
+  },
+  {
+   "category": "tests",
+   "component": "Block validation",
+   "added": 217,
+   "deleted": 0,
+   "changed": 217
+  },
+  {
+   "category": "tests",
+   "component": "Cryptographic integration",
+   "added": 68,
+   "deleted": 0,
+   "changed": 68
+  },
+  {
+   "category": "tests",
+   "component": "Engine API",
+   "added": 91,
+   "deleted": 0,
+   "changed": 91
+  },
+  {
+   "category": "tests",
+   "component": "Other",
+   "added": 1828,
+   "deleted": 0,
+   "changed": 1828
+  },
+  {
+   "category": "tests",
+   "component": "Other (L2 code touched)",
+   "added": 2,
+   "deleted": 0,
+   "changed": 2
+  },
+  {
+   "category": "tests",
+   "component": "Other (stateless guest)",
+   "added": 1,
+   "deleted": 0,
+   "changed": 1
+  },
+  {
+   "category": "tests",
+   "component": "P2P networking",
+   "added": 1,
+   "deleted": 0,
+   "changed": 1
+  },
+  {
+   "category": "tests",
+   "component": "RPC (submission and queries)",
+   "added": 4,
+   "deleted": 0,
+   "changed": 4
+  },
+  {
+   "category": "tests",
+   "component": "Transaction types and serialization",
+   "added": 2,
+   "deleted": 0,
+   "changed": 2
+  },
+  {
+   "category": "tests",
+   "component": "Transaction validation",
+   "added": 64,
+   "deleted": 0,
+   "changed": 64
+  },
+  {
+   "category": "tooling",
+   "component": "-",
+   "added": 7,
+   "deleted": 0,
+   "changed": 7
+  }
+ ],
+ "totals": {
+  "build configuration": {
+   "added": 6,
+   "deleted": 1,
+   "changed": 7
+  },
+  "documentation": {
+   "added": 131,
+   "deleted": 9,
+   "changed": 140
+  },
+  "generated or lock": {
+   "added": 402,
+   "deleted": 0,
+   "changed": 402
+  },
+  "production": {
+   "added": 1068,
+   "deleted": 97,
+   "changed": 1165
+  },
+  "tests": {
+   "added": 2632,
+   "deleted": 0,
+   "changed": 2632
+  },
+  "tooling": {
+   "added": 7,
+   "deleted": 0,
+   "changed": 7
+  }
+ }
+}

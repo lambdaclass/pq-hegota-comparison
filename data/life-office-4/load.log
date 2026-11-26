@@ -1,0 +1,31 @@
+2026-11-26T12:47:50Z clean exit=0 load=[3.24 3.92 2.80] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::measure
+2026-11-26T12:50:26Z clean exit=0 load=[1.17 2.66 2.49] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::measure
+2026-11-26T12:50:57Z clean exit=0 load=[0.71 2.40 2.41] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::verification_microbenchmark
+2026-11-26T12:55:56Z clean exit=0 load=[1.53 4.49 3.73] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::measure
+2026-11-26T12:57:41Z clean exit=0 load=[1.04 3.39 3.41] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::measure
+2026-11-26T12:58:12Z clean exit=0 load=[1.86 3.28 3.37] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::verification_microbenchmark
+2026-11-26T13:03:16Z clean exit=0 load=[2.32 4.83 4.36] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::measure
+2026-11-26T13:05:01Z clean exit=0 load=[1.18 3.64 3.98] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::measure
+2026-11-26T13:05:33Z clean exit=0 load=[0.74 3.26 3.84] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::verification_microbenchmark
+2026-11-26T13:10:43Z clean exit=0 load=[1.69 4.70 4.71] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::measure
+2026-11-26T13:12:27Z clean exit=0 load=[1.00 3.53 4.28] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::measure
+2026-11-26T13:12:59Z clean exit=0 load=[0.61 3.19 4.14] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::verification_microbenchmark
+campaign finished 2026-11-26T13:12:59Z
+2026-11-26T13:23:52Z clean exit=0 load=[4.23 5.96 5.10] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::measure
+2026-11-26T13:26:45Z clean exit=0 load=[1.15 3.72 4.37] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::measure
+2026-11-26T13:27:16Z clean exit=0 load=[0.70 3.36 4.23] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::verification_microbenchmark
+campaign finished 2026-11-26T13:27:16Z
+2026-11-26T14:28:46Z clean exit=0 load=[8.21 10.82 8.37] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::measure
+2026-11-26T14:45:03Z clean exit=0 load=[9.25 13.02 11.49] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::measure
+2026-11-26T14:45:34Z clean exit=0 load=[5.60 11.77 11.12] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::verification_microbenchmark
+campaign finished 2026-11-26T14:45:34Z
+2026-11-26T14:56:45Z clean exit=0 load=[7.40 9.29 9.74] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::measure
+2026-11-26T15:00:37Z clean exit=0 load=[8.25 9.27 9.62] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::measure
+2026-11-26T15:01:09Z clean exit=0 load=[4.68 8.26 9.27] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::verification_microbenchmark
+2026-11-26T15:25:11Z clean exit=0 load=[7.90 11.59 11.60] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::measure
+2026-11-26T15:43:50Z clean exit=0 load=[7.20 11.46 12.01] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::measure
+2026-11-26T15:44:21Z clean exit=0 load=[4.36 10.36 11.62] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::verification_microbenchmark
+2026-11-26T16:08:43Z clean exit=0 load=[6.64 11.10 11.82] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::measure
+2026-11-26T16:27:47Z clean exit=0 load=[7.97 11.57 11.94] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::measure
+2026-11-26T16:28:19Z clean exit=0 load=[4.83 10.47 11.56] cargo test --release -p ethrex-test --test ethrex_tests -- --ignored --nocapture --test-threads=1 pqx::lifecycle::verification_microbenchmark
+campaign finished 2026-11-26T16:28:19Z

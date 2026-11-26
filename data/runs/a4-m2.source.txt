@@ -1,0 +1,9 @@
+label=a4-m2
+checkout=<checkouts>/ethrex-wt/pqx-a4-m2
+branch=pqx-a4-m2
+head=3b21a4d25762e025506c29f569bf133d5e868c66
+head_tree=b556ca11e3d3817839e490da34dadc78d68a2bb8
+measured_tree=b556ca11e3d3817839e490da34dadc78d68a2bb8
+uncommitted_paths=0
+copied=2026-11-26T14:07:19Z
+host=user@measurement-host
