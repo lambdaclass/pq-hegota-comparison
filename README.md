@@ -163,5 +163,5 @@ baseline.
 
 The specification snapshots in `specs/` are redistributed under the CC0 waiver that each of them
 carries. The files in `harness/` and `m2/leansphincs_aggregation.rs` are copies of files in the
-ethrex branches, which are under ethrex's licence (MIT or Apache-2.0). No licence has been attached
-yet to the report, the data and the scripts of this repository.
+ethrex branches, which are under ethrex's licence (MIT or Apache-2.0). The report, the data and the scripts of this
+repository are dual-licensed under MIT or Apache-2.0, at your option.
